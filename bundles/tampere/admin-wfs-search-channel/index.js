@@ -4,6 +4,6 @@ import './Channels';
 import './Tile';
 import './resources/css/style.css';
 
-Oskari.bundle('selected-featuredata', () =>
-    Oskari.clazz.create("Oskari.mapframework.bundle.selected-featuredata.SelectedFeatureDataBundleInstance")
+Oskari.bundle('admin-wfs-search-channel', () =>
+    Oskari.clazz.create("Oskari.tampere.bundle.tampere.AdminWfsSearchChannelBundleInstance")
 );
