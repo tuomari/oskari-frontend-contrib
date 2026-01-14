@@ -3,5 +3,5 @@ import './Flyout'
 import './resources/css/style.css'
 
 Oskari.bundle('selected-featuredata', () =>
-    Oskari.clazz.create('OOskari.mapframework.bundle.selected-featuredata.SelectedFeatureDataBundleInstance')
+    Oskari.clazz.create('Oskari.mapframework.bundle.selected-featuredata.SelectedFeatureDataBundleInstance')
 );
