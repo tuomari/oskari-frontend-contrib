@@ -1,8 +1,8 @@
-import './service/WfsSearchService'
-import './service/ChannelOptionService'
-import './instance'
-import './resources/css/style.scss'
 
-Oskari.bundle( 'search-from-channels', () =>
-    Oskari.clazz.create('Oskari.tampere.bundle.searchfromchannels.SearchFromChannelsBundleInstance')
+import './instance'
+import './Flyout'
+import './resources/css/style.css'
+
+Oskari.bundle('selected-featuredata', () =>
+    Oskari.clazz.create('OOskari.mapframework.bundle.selected-featuredata.SelectedFeatureDataBundleInstance')
 );
